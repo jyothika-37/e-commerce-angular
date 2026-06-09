@@ -1,0 +1,102 @@
+/* Main Section */
+.container {
+  padding: 80px 20px;
+  background: #f8fafc;
+}
+
+/* Row Alignment */
+.row {
+  align-items: center;
+  gap: 30px;
+}
+
+/* Image Styling */
+.col img {
+  width: 100%;
+  max-width: 550px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(79, 70, 229, 0.2);
+  transition: all 0.4s ease;
+}
+
+.col img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 15px 40px rgba(124, 58, 237, 0.3);
+}
+
+/* Text Column */
+.col:last-child {
+  text-align: left;
+  padding: 20px;
+}
+
+/* Paragraph Styling */
+.col p {
+  color: #4b5563;
+  font-size: 1rem;
+  line-height: 1.9;
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+/* Highlight First Paragraph */
+.col p:first-child {
+  font-size: 1.1rem;
+  color: #1f2937;
+  font-weight: 500;
+}
+
+
+
+/* Optional Heading */
+.about-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #4f46e5;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.about-title::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: #ff7b00;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  border-radius: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .col:last-child {
+    border-left: none;
+    border-top: 5px solid #7c3aed;
+    padding-left: 15px;
+    padding-top: 25px;
+    text-align: center;
+  }
+
+  .col p {
+    text-align: center;
+  }
+
+  .col img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 50px 15px;
+  }
+
+  .col p {
+    font-size: 0.95rem;
+  }
+}

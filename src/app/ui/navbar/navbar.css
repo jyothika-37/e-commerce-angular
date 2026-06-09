@@ -1,0 +1,93 @@
+/* Navbar Base */
+.navbar {
+  background: rgba(10, 10, 10, 0.95) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  padding: 12px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+
+/* Brand */
+.navbar-brand {
+  color: #b00d0d !important;
+  font-size: 1.7rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #d1d5db !important;
+}
+
+/* Navbar Links */
+.navbar-nav {
+  margin-left: auto;
+  gap: 10px;
+}
+
+.nav-link {
+  color: #b00d0d !important;
+  font-weight: 500;
+  position: relative;
+  padding: 8px 14px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.nav-link:hover {
+  color: #ffffff !important;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Active Link */
+.nav-link.active {
+  color: #b00d0d !important;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Premium Underline */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  bottom: 4px;
+  width: 0;
+  height: 2px;
+  background: #b00d0d;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: calc(100% - 28px);
+}
+
+/* Toggler */
+.navbar-toggler {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 6px 10px;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* Mobile */
+@media (max-width: 991px) {
+  .navbar-nav {
+    margin-top: 15px;
+    text-align: center;
+    gap: 5px;
+  }
+
+  .nav-link {
+    margin: 4px 0;
+  }
+}

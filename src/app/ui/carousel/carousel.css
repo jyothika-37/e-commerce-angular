@@ -1,0 +1,98 @@
+/* Carousel container */
+.hero-carousel {
+  margin: 20px auto;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(79, 70, 229, 0.25);
+}
+
+/* Carousel items */
+.carousel-item {
+  position: relative;
+}
+
+/* Images */
+.hero-carousel img {
+  height: 520px;
+  width: 100%;
+  object-fit: cover;
+  filter: brightness(0.55);
+  transition: transform 6s ease-in-out;
+}
+
+/* Zoom effect on active slide */
+.carousel-item.active img {
+  transform: scale(1.08);
+}
+
+/* Dark overlay ONLY on first slide */
+.carousel-item:first-child::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45); /* increase to 0.6 if needed */
+  z-index: 1;
+}
+
+/* Keep content above overlay */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  bottom: 25%;
+  text-align: left;
+}
+
+/* Heading */
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #8a0202;
+  
+}
+
+/* Paragraph */
+.hero-content p {
+  font-size: 1.2rem;
+  color: #000000;
+  margin-bottom: 15px;
+}
+
+/* Button */
+.hero-btn {
+  background: linear-gradient(90deg, #020202, #191919);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #ffd700;
+  color: #000000;
+  transform: translateY(-2px);
+}
+
+/* Controls */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 50%;
+  padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-carousel img {
+    height: 320px;
+  }
+
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+}
